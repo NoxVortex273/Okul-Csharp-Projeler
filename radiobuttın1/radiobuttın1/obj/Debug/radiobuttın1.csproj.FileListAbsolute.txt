@@ -1,0 +1,10 @@
+C:\Users\Ogrenci\Desktop\radiobuttın1\radiobuttın1\bin\Debug\radiobuttın1.exe.config
+C:\Users\Ogrenci\Desktop\radiobuttın1\radiobuttın1\bin\Debug\radiobuttın1.exe
+C:\Users\Ogrenci\Desktop\radiobuttın1\radiobuttın1\bin\Debug\radiobuttın1.pdb
+C:\Users\Ogrenci\Desktop\radiobuttın1\radiobuttın1\obj\Debug\radiobuttın1.csproj.AssemblyReference.cache
+C:\Users\Ogrenci\Desktop\radiobuttın1\radiobuttın1\obj\Debug\radiobuttın1.Form1.resources
+C:\Users\Ogrenci\Desktop\radiobuttın1\radiobuttın1\obj\Debug\radiobuttın1.Properties.Resources.resources
+C:\Users\Ogrenci\Desktop\radiobuttın1\radiobuttın1\obj\Debug\radiobuttın1.csproj.GenerateResource.cache
+C:\Users\Ogrenci\Desktop\radiobuttın1\radiobuttın1\obj\Debug\radiobuttın1.csproj.CoreCompileInputs.cache
+C:\Users\Ogrenci\Desktop\radiobuttın1\radiobuttın1\obj\Debug\radiobuttın1.exe
+C:\Users\Ogrenci\Desktop\radiobuttın1\radiobuttın1\obj\Debug\radiobuttın1.pdb

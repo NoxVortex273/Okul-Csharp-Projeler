@@ -1,0 +1,10 @@
+C:\Users\Ogrenci\Desktop\termometre1\termometre1\bin\Debug\termometre1.exe.config
+C:\Users\Ogrenci\Desktop\termometre1\termometre1\bin\Debug\termometre1.exe
+C:\Users\Ogrenci\Desktop\termometre1\termometre1\bin\Debug\termometre1.pdb
+C:\Users\Ogrenci\Desktop\termometre1\termometre1\obj\Debug\termometre1.csproj.AssemblyReference.cache
+C:\Users\Ogrenci\Desktop\termometre1\termometre1\obj\Debug\termometre1.Form1.resources
+C:\Users\Ogrenci\Desktop\termometre1\termometre1\obj\Debug\termometre1.Properties.Resources.resources
+C:\Users\Ogrenci\Desktop\termometre1\termometre1\obj\Debug\termometre1.csproj.GenerateResource.cache
+C:\Users\Ogrenci\Desktop\termometre1\termometre1\obj\Debug\termometre1.csproj.CoreCompileInputs.cache
+C:\Users\Ogrenci\Desktop\termometre1\termometre1\obj\Debug\termometre1.exe
+C:\Users\Ogrenci\Desktop\termometre1\termometre1\obj\Debug\termometre1.pdb

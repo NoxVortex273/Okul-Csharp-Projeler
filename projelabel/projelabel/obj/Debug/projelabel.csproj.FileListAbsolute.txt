@@ -1,0 +1,10 @@
+C:\Users\Ogrenci\Desktop\projelabel\projelabel\bin\Debug\projelabel.exe.config
+C:\Users\Ogrenci\Desktop\projelabel\projelabel\bin\Debug\projelabel.exe
+C:\Users\Ogrenci\Desktop\projelabel\projelabel\bin\Debug\projelabel.pdb
+C:\Users\Ogrenci\Desktop\projelabel\projelabel\obj\Debug\projelabel.csproj.AssemblyReference.cache
+C:\Users\Ogrenci\Desktop\projelabel\projelabel\obj\Debug\projelabel.Form1.resources
+C:\Users\Ogrenci\Desktop\projelabel\projelabel\obj\Debug\projelabel.Properties.Resources.resources
+C:\Users\Ogrenci\Desktop\projelabel\projelabel\obj\Debug\projelabel.csproj.GenerateResource.cache
+C:\Users\Ogrenci\Desktop\projelabel\projelabel\obj\Debug\projelabel.csproj.CoreCompileInputs.cache
+C:\Users\Ogrenci\Desktop\projelabel\projelabel\obj\Debug\projelabel.exe
+C:\Users\Ogrenci\Desktop\projelabel\projelabel\obj\Debug\projelabel.pdb
