@@ -1,0 +1,10 @@
+C:\Users\Ogrenci\Desktop\ifyapilari\ifyapilari\bin\Debug\ifyapilari.exe.config
+C:\Users\Ogrenci\Desktop\ifyapilari\ifyapilari\bin\Debug\ifyapilari.exe
+C:\Users\Ogrenci\Desktop\ifyapilari\ifyapilari\bin\Debug\ifyapilari.pdb
+C:\Users\Ogrenci\Desktop\ifyapilari\ifyapilari\obj\Debug\ifyapilari.csproj.AssemblyReference.cache
+C:\Users\Ogrenci\Desktop\ifyapilari\ifyapilari\obj\Debug\ifyapilari.Form1.resources
+C:\Users\Ogrenci\Desktop\ifyapilari\ifyapilari\obj\Debug\ifyapilari.Properties.Resources.resources
+C:\Users\Ogrenci\Desktop\ifyapilari\ifyapilari\obj\Debug\ifyapilari.csproj.GenerateResource.cache
+C:\Users\Ogrenci\Desktop\ifyapilari\ifyapilari\obj\Debug\ifyapilari.csproj.CoreCompileInputs.cache
+C:\Users\Ogrenci\Desktop\ifyapilari\ifyapilari\obj\Debug\ifyapilari.exe
+C:\Users\Ogrenci\Desktop\ifyapilari\ifyapilari\obj\Debug\ifyapilari.pdb

@@ -1,0 +1,10 @@
+C:\Users\Ogrenci\Desktop\modalma1\modalma1\obj\Debug\modalma1.csproj.AssemblyReference.cache
+C:\Users\Ogrenci\Desktop\modalma1\modalma1\obj\Debug\modalma1.Form1.resources
+C:\Users\Ogrenci\Desktop\modalma1\modalma1\obj\Debug\modalma1.Properties.Resources.resources
+C:\Users\Ogrenci\Desktop\modalma1\modalma1\obj\Debug\modalma1.csproj.GenerateResource.cache
+C:\Users\Ogrenci\Desktop\modalma1\modalma1\obj\Debug\modalma1.csproj.CoreCompileInputs.cache
+C:\Users\Ogrenci\Desktop\modalma1\modalma1\bin\Debug\modalma1.exe.config
+C:\Users\Ogrenci\Desktop\modalma1\modalma1\bin\Debug\modalma1.exe
+C:\Users\Ogrenci\Desktop\modalma1\modalma1\bin\Debug\modalma1.pdb
+C:\Users\Ogrenci\Desktop\modalma1\modalma1\obj\Debug\modalma1.exe
+C:\Users\Ogrenci\Desktop\modalma1\modalma1\obj\Debug\modalma1.pdb
